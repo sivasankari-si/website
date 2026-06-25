@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AJ Cards</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Opening Animation -->
+
+<div id="loader">
+
+    <div class="invitation">
+
+        <div class="left-flap"></div>
+
+        <div class="center-card">
+
+            <div class="shine"></div>
+
+            <h1>AJ Cards</h1>
+
+            <p class="typing">
+                <b>Creating Beautiful Invitations</b>
+            </p>
+
+        </div>
+
+        <div class="right-flap"></div>
+
+    </div>
+
+</div>
+
+<!-- Main Website -->
+
+<div id="website-content">
+
+<header>
+    <nav class="navbar">
+        <div class="logo">AJ Cards</div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#gallery" class="menu-gallery">Gallery</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>Welcome To AJ Cards</h1>
+
+    <h2>Your Dream Invitation Perfectly Designed</h2>
+
+    <button class="view-btn" id="btn"><b>View Designs</b></button>
+
+</section>
+<section id="gallery" class="gallery">
+
+    <h2>Our Designs</h2>
+
+    <div class="gallery-grid">
+
+        <img src="images/card1.jpg" onclick="openModal(this.src)">
+        <img src="images/card2.jpg" onclick="openModal(this.src)">
+        <img src="images/card3.jpg" onclick="openModal(this.src)">
+        <img src="images/card4.jpg" onclick="openModal(this.src)">
+
+    </div>
+
+</section>
+
+<!-- Modal -->
+
+<div id="imageModal" class="modal">
+
+    <span class="close" onclick="closeModal()">&times;</span>
+
+    <img id="modalImage">
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
